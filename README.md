@@ -2,14 +2,14 @@
 
 > **Funny Flow, Happy Connect — 창의적인 플레이, 혁신적인 개발**  
 > **공식 서비스 도메인:** [https://iwaffle.kr/](https://iwaffle.kr/)  
-> **문서 버전:** v2.5.2 (i18n 다국어 시스템, Moodify Q, 5대 Study 가이드, 커피 후원 플랫폼 통합본)
+> **문서 버전:** v2.6 (실시간 파티 게임 PartyPop 연동, i18n 다국어 시스템, Moodify Q, 5대 Study 가이드, 커피 후원 플랫폼 통합본)
 
 [![Platform](https://img.shields.io/badge/Platform-Web-blue.svg)](https://iwaffle.kr/)
 [![i18n](https://img.shields.io/badge/i18n-KO%20|%20EN%20|%20JA%20|%20ZH-orange.svg)](https://iwaffle.kr/)
 [![License](https://img.shields.io/badge/License-Proprietary-red.svg)](https://iwaffle.kr/)
 [![Payments](https://img.shields.io/badge/Payments-PortOne%20%7C%20PayPal-green.svg)](https://iwaffle.kr/donate/)
 
-와플커뮤니케이션은 실시간 AI 마케팅 솔루션, 캐주얼 보드게임, 교육용 인터랙티브 앱, AI 음악 추천 및 제작(Moodify Q) 솔루션을 개발하는 소프트웨어 개발사입니다.  
+와플커뮤니케이션은 실시간 AI 마케팅 솔루션, 실시간 파티 게임(PartyPop), 교육용 인터랙티브 앱, AI 음악 추천 및 제작(Moodify Q) 솔루션을 개발하는 소프트웨어 개발사입니다.  
 본 프로젝트는 **브랜드 아이덴티티를 나타내는 프리미엄 공식 웹사이트**, 지속 가능한 창작 생태계를 위한 **글로벌 커피 후원 플랫폼(Coffee Donation)**, 그리고 실전 개발 노하우를 공유하는 **5대 Engineering Study 실전 가이드**를 원스톱으로 제공하는 제로-빌드(Zero-Build) 바닐라 웹 플랫폼입니다.
 
 ---
@@ -37,7 +37,7 @@
 
 ### ⚡ 4. Our Services (6대 핵심 서비스 라인업)
 1. ⚡ **트래픽 캐쳐 AI (Traffic Catcher):** 실시간 급상승 키워드 & 트렌드 기반 올인원 AI 자동 글작성 마케팅 플랫폼 ([trafficcatcher.ai](https://www.trafficcatcher.ai))
-2. 🎮 **캐주얼 & 온라인 게임:** 소셜 엔터테인먼트, 혁신적인 보드게임 및 파티게임
+2. 🎮🎉 **실시간 파티 게임 (PartyPop):** 앱 설치 없이 QR·초대 링크로 최대 150명이 실시간 참여하는 무료 단체 파티 게임 7종 및 챔피언십 모드 ([partypop.io](http://partypop.io))
 3. 📚 **교육용 앱 솔루션 (EduTech):** 재미와 배움을 효과적으로 융합한 인터랙티브 에듀테크
 4. 🎵 **Moodify Q (AI 음악 솔루션):** 사진과 감정을 분석하여 맞춤형 배경음악과 플레이리스트를 제작하는 스마트 AI 음악 솔루션 ([moodifyq.com](https://moodifyq.com))
 5. ☕🎵 **Music Diffuser:** 공부, 업무, 휴식/명상을 위한 감성 AI Lo-Fi & Ambient 음악 공식 유튜브 채널 ([@Music_Diffuser](https://www.youtube.com/@Music_Diffuser))
@@ -106,7 +106,7 @@ WaffleComm/
 ├── script.js                # 안티그래비티 물리 엔진 & 스크롤 애니메이션
 ├── sitemap.xml              # 4개 국어 hreflang 지원 다국어 사이트맵
 ├── robots.txt               # 검색엔진 크롤러 최적화 명세
-├── WEBSITE_PLANNING.md      # 통합 기획서 마크다운 원본 (v2.5)
+├── WEBSITE_PLANNING.md      # 통합 기획서 마크다운 원본 (v2.6)
 ├── WEBSITE_PLANNING.html    # 통합 기획서 인터랙티브 웹 뷰어
 ├── README.md                # 저장소 메인 설명서
 └── README.html              # README 인터랙티브 웹 뷰어

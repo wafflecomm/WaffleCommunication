@@ -1,7 +1,7 @@
 ﻿# 🧇 와플커뮤니케이션 통합 홈페이지 & 커피 후원 플랫폼 상세 기획서
 > **Waffle Communication Official Website & Coffee Donation Platform Specification**  
-> **문서 버전:** v2.5 (i18n 4개국어 다국어 시스템, Moodify Q, 5대 Study 가이드, SEO 인프라 전면 고도화 개정판)  
-> **최종 수정일:** 2026년 9월 20일  
+> **문서 버전:** v2.6 (실시간 파티 게임 PartyPop 연동, i18n 4개국어 다국어 시스템, Moodify Q, 5대 Study 가이드, SEO 인프라 전면 고도화 개정판)  
+> **최종 수정일:** 2026년 12월 18일  
 > **작성자 / 총괄:** 와플커뮤니케이션 (대표자: 김인섭)
 
 ---
@@ -34,7 +34,7 @@
 ## 1. 프로젝트 개요 (Project Overview)
 
 ### 1.1 서비스 비전 및 목적
-와플커뮤니케이션(Waffle Communication)은 실시간 AI 마케팅 솔루션, 캐주얼 보드게임, 교육용 인터랙티브 앱, AI 음악 추천 및 생성 솔루션을 개발하는 테크 소프트웨어 개발사입니다.  
+와플커뮤니케이션(Waffle Communication)은 실시간 AI 마케팅 솔루션, 실시간 파티 게임(PartyPop), 교육용 인터랙티브 앱, AI 음악 추천 및 생성 솔루션을 개발하는 테크 소프트웨어 개발사입니다.  
 본 프로젝트는 **브랜드 아이덴티티를 나타내는 프리미엄 공식 웹사이트**와 함께, 지속 가능한 오픈소스 개발 및 창작 생태계를 지원하기 위한 **글로벌 커피 후원 플랫폼(Coffee Donation System)**, 그리고 개발자 생태계 기여를 위한 **5대 Engineering Study 실전 가이드**를 원스톱으로 구축하고 서비스하는 것을 목적으로 합니다.
 
 ### 1.2 핵심 개발 목표
@@ -186,7 +186,7 @@
 
 ### 6.2 6대 핵심 서비스 라인업 (Our Services)
 1. ⚡ **1. 트래픽 캐쳐 (Traffic Catcher AI)**: 실시간 급상승 키워드 & 트렌드 기반 올인원 AI 자동 글작성 마케팅 플랫폼 ([trafficcatcher.ai](https://www.trafficcatcher.ai))
-2. 🎮 **2. 캐주얼 & 온라인 게임**: 소셜 엔터테인먼트, 혁신적인 보드게임 및 파티게임
+2. 🎮🎉 **2. 실시간 파티 게임 (PartyPop)**: 앱 설치 없이 QR·초대 링크로 최대 150명이 실시간 참여하는 무료 단체 파티 게임(경품 뽑기, 룰렛, 빙고, 랜덤 레이싱, 도전 골든벨 등 7종 및 챔피언십 모드) ([partypop.io](http://partypop.io), `asset/images/service-partypop.jpg`)
 3. 📚 **3. 교육용 앱 솔루션**: 재미와 배움을 융합한 에듀테크 서비스
 4. 🎵 **4. AI 음악 추천 및 제작 (Moodify Q)**: 사진과 감정을 분석하여 맞춤형 배경음악과 플레이리스트를 제작하는 스마트 AI 음악 솔루션 ([moodifyq.com](https://moodifyq.com), `asset/images/service-moodifyq.png`)
 5. ☕🎵 **5. Music Diffuser (YouTube 공식 채널)**: 공부, 업무, 휴식/명상을 위한 감성적인 AI Lo-Fi & Ambient 배경음악 채널 ([@Music_Diffuser](https://www.youtube.com/@Music_Diffuser))
@@ -375,6 +375,7 @@ ALTER PUBLICATION supabase_realtime ADD TABLE public.donations;
 1. ✅ **🌐 다국어(i18n) 지원 완료**: 4개 국어(한국어, 영어, 일본어, 중국어) 실시간 전환 엔진 구축 완료
 2. ✅ **📚 Engineering Study 가이드 구축 완료**: 5대 핵심 실전 개발 가이드라인 완비
 3. ✅ **🎵 Moodify Q 서비스 리뉴얼 완료**: 공식 서비스 도메인 연동 및 UI 에셋 최신화
-4. **🏆 후원자 명예의 전당 (Leaderboard)**: 누적 후원 잔 수 기준 Top 10 크리에이터 및 서포터 뱃지 부여
-5. **🔔 실시간 디스코드/슬랙 웹훅 알림**: 후원 발생 시 크리에이터 채널로 즉시 응원 메시지 알림 봇 연동
-6. **🎟️ 디지털 리워드 다운로드**: 정기 후원자 대상 독점 월페이퍼, 음원 스템 파일 다운로드 기능 연계
+4. ✅ **🎉 실시간 파티 게임(PartyPop) 서비스 연동 완료**: 공식 도메인([partypop.io](http://partypop.io)) 연결, 전용 16:9 배너 에셋(`asset/images/service-partypop.jpg`) 및 4개 국어(i18n) 문구 반영
+5. **🏆 후원자 명예의 전당 (Leaderboard)**: 누적 후원 잔 수 기준 Top 10 크리에이터 및 서포터 뱃지 부여
+6. **🔔 실시간 디스코드/슬랙 웹훅 알림**: 후원 발생 시 크리에이터 채널로 즉시 응원 메시지 알림 봇 연동
+7. **🎟️ 디지털 리워드 다운로드**: 정기 후원자 대상 독점 월페이퍼, 음원 스템 파일 다운로드 기능 연계
